@@ -8,6 +8,7 @@ Its columns are tconst, titleType, primaryTitle, originalTitle, isAdult, startYe
 
 - `analyzer.py`: cleans the sample and prints the calculations
 - `movies_sample.csv`: the sample dataset
+- kaggle dataset: https://www.kaggle.com/datasets/fabriziocominetti/imdb-data
 
 ## How it works
 
